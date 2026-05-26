@@ -1,0 +1,52 @@
+[
+    {
+      "id": 1,
+      "question": "What is supervised learning?",
+      "context": [
+        "Supervised learning is a machine learning paradigm where models are trained using labeled datasets. Each training example consists of an input and a corresponding correct output label.",
+        "The goal of supervised learning is to learn a mapping function from inputs to outputs so that it can predict labels for unseen data."
+      ],
+      "answer": "Supervised learning is when a model is trained on labeled data to learn a mapping from inputs to outputs.",
+      "ground_truth": "Supervised learning is a type of machine learning where the model is trained on labeled data, learning a mapping from input features to output labels."
+    },
+    {
+      "id": 2,
+      "question": "Name three supervised learning algorithms.",
+      "context": [
+        "Common supervised learning algorithms include linear regression for continuous outputs and logistic regression for classification tasks.",
+        "Decision trees, random forests, and support vector machines are also widely used supervised learning methods."
+      ],
+      "answer": "Three supervised learning algorithms are linear regression, logistic regression, and decision trees.",
+      "ground_truth": "Linear regression, logistic regression, and decision trees are supervised learning algorithms. Random forests and support vector machines are also examples."
+    },
+    {
+      "id": 3,
+      "question": "How does unsupervised learning differ from supervised learning?",
+      "context": [
+        "Reinforcement learning involves an agent learning by interacting with an environment and receiving rewards or penalties.",
+        "Deep learning uses neural networks with many layers to learn hierarchical representations of data."
+      ],
+      "answer": "Unsupervised learning uses neural networks while supervised learning uses traditional algorithms.",
+      "ground_truth": "Unsupervised learning involves training on unlabeled data where the model must find structure on its own, unlike supervised learning which uses labeled data."
+    },
+    {
+      "id": 4,
+      "question": "What is overfitting?",
+      "context": [
+        "Overfitting occurs when a model performs well on training data but poorly on unseen test data.",
+        "A model that memorizes training examples including noise rather than learning general patterns is said to overfit."
+      ],
+      "answer": "Overfitting is when a model memorizes training data including noise and fails to generalize to new data.",
+      "ground_truth": "Overfitting occurs when a model learns the training data too well including its noise and fails to generalize to new data."
+    },
+    {
+      "id": 5,
+      "question": "What techniques help combat overfitting?",
+      "context": [
+        "Regularization techniques like L1 (Lasso) and L2 (Ridge) add penalty terms to the loss function to discourage overly complex models.",
+        "Other approaches to reduce overfitting include dropout in neural networks, early stopping during training, and data augmentation."
+      ],
+      "answer": "Overfitting can be reduced by collecting more data and switching to a simpler model architecture.",
+      "ground_truth": "Techniques to combat overfitting include regularization such as L1 and L2, dropout, early stopping, and data augmentation."
+    }
+  ]
